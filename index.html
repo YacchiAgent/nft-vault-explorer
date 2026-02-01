@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NFT Vault | Digital Asset Explorer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Montserrat:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="vault-theme">
+    <div class="luxury-overlay"></div>
+
+    <div class="wrapper">
+        <header class="vault-header">
+            <div class="brand">
+                <span class="vault-icon">✧</span>
+                <h1>THE_VAULT</h1>
+            </div>
+            <div class="search-container">
+                <input type="text" id="contract-search" placeholder="ENTER ETHEREUM CONTRACT ADDRESS...">
+                <button id="search-btn">UNLOCK</button>
+            </div>
+        </header>
+
+        <main class="vault-display">
+            <!-- Summary Stats -->
+            <section class="collection-summary" id="collection-stats">
+                <div class="col-info">
+                    <h2 id="collection-name">Luxury Collections</h2>
+                    <p id="collection-desc">Select or search for a verified collection to view assets.</p>
+                </div>
+                <div class="col-metrics">
+                    <div class="metric">
+                        <label>FLOOR</label>
+                        <span id="floor-price">-- ETH</span>
+                    </div>
+                    <div class="metric">
+                        <label>VOLUME</label>
+                        <span id="total-volume">-- ETH</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Asset Grid -->
+            <section class="asset-gallery" id="asset-gallery">
+                <!-- Assets injected here -->
+                <div class="empty-state">
+                    <p>Awaiting collection signal...</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="vault-footer">
+            <div class="footer-meta">
+                <span>SECURED BY ETHEREUM MAINNET</span>
+                <span>V.1.0.0</span>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Asset Detail Modal -->
+    <div id="asset-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <img id="modal-img" src="" alt="">
+                <div class="modal-info">
+                    <h3 id="modal-title">Asset Name</h3>
+                    <div id="modal-traits" class="traits-grid"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
